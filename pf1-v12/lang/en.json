@@ -1,0 +1,27 @@
+{
+  "TYPES": {
+    "RegionBehavior": {
+      "pf1-regions.addCondition": "Add Condition",
+      "pf1-regions.removeCondition": "Remove Condition",
+      "pf1-regions.toggleCondition": "Toggle Condition",
+      "pf1-regions.addBuff": "Add Buff",
+      "pf1-regions.removeBuff": "Remove Buff",
+      "pf1-regions.toggleBuff": "Toggle Buff"
+    }
+  },
+  "PF1Regions": {
+    "Trigger": "Trigger",
+    "TriggerHint": "Moves In/Out also triggers when passing through.",
+    "Enters": "Token Enters",
+    "Exits": "Token Exits",
+    "MovesIn": "Token Moves In",
+    "MovesOut": "Token Moves Out",
+    "Condition": "Condition",
+    "ChooseCondition": "Choose a condition",
+    "Buff": "Buff",
+    "BuffHint": "Drop a buff item here.",
+    "UnknownCondition": "Unknown PF1 condition: {condition}",
+    "InvalidBuff": "The selected source must be an existing PF1 buff item: {uuid}",
+    "ActionFailed": "{behavior} failed for {actor}: {error}"
+  }
+}

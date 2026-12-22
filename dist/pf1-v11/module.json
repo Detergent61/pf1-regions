@@ -1,0 +1,29 @@
+{
+  "id": "pf1-regions",
+  "title": "PF1 Regions",
+  "description": "Single-action region behaviors for PF1 conditions and buffs.",
+  "version": "0.1.2",
+  "authors": [{ "name": "mattp" }],
+  "compatibility": { "minimum": "13", "verified": "13", "maximum": "13" },
+  "relationships": {
+    "systems": [{
+      "id": "pf1",
+      "type": "system",
+      "compatibility": { "minimum": "11.11", "verified": "11.11", "maximum": "11.999" }
+    }]
+  },
+  "esmodules": ["scripts/main.mjs"],
+  "languages": [{ "lang": "en", "name": "English", "path": "lang/en.json" }],
+  "documentTypes": {
+    "RegionBehavior": {
+      "addCondition": {},
+      "removeCondition": {},
+      "toggleCondition": {},
+      "addBuff": {},
+      "removeBuff": {},
+      "toggleBuff": {}
+    }
+  },
+  "readme": "README.md",
+  "license": "LICENSE"
+}
