@@ -1,5 +1,15 @@
 # PF1 Regions
 
+## Project versions
+
+| System | Source | Version |
+| --- | --- | --- |
+| PF1 v11 | repository root | 0.1.2 |
+| PF1 v12 | `pf1-v12/` | 0.2.0-alpha.1 |
+
+The versioned distributions are in `dist/`. Pre-release versions are marked `alpha`.
+
+
 A small module for Foundry VTT v13 and Pathfinder 1e v11.11. Adds six independent, single-action region behaviors. No module dependencies.
 
 This project root remains the **PF1 v11** distribution. The separate **PF1 v12 / Foundry v14** distribution is in `pf1-v12/`; see [DISTRIBUTIONS.md](DISTRIBUTIONS.md) for compatibility and build commands.
