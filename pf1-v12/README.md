@@ -2,7 +2,7 @@
 
 Six single-action region behaviors for Foundry VTT 14.370 or later within v14, and Pathfinder 1e v12. No module dependencies.
 
-Version **0.2.0-alpha.1** is an initial compatibility release. Automated checks use the released PF1 12.0 source and installed Foundry 14.371 code with document fixtures. Live-world validation remains pending.
+Version **0.2.1** is an initial compatibility release. Automated checks use the released PF1 12.0 source and installed Foundry 14.371 code with document fixtures. Live-world validation remains pending.
 
 | Behavior | Action |
 | --- | --- |
@@ -15,7 +15,7 @@ Version **0.2.0-alpha.1** is an initial compatibility release. Automated checks 
 
 ## Installation and upgrading
 
-Extract `pf1-regions-0.2.0-alpha.1-pf1-v12.zip` into `Data/modules/pf1-regions` so that `module.json` is directly in that folder. Enable **PF1 Regions**, then reload all connected clients. A connected GM is required; Foundry's designated active GM performs the updates.
+Extract `pf1-regions-0.2.1-pf1-v12.zip` into `Data/modules/pf1-regions` so that `module.json` is directly in that folder. Enable **PF1 Regions**, then reload all connected clients. A connected GM is required; Foundry's designated active GM performs the updates.
 
 The v11 and v12 distributions retain the same module ID and all six behavior type IDs, trigger values, selectors and source flags. Existing saved region behavior configurations carry across a normal world upgrade. Install only the distribution appropriate for that world's Foundry and PF1 versions. Keep a backup of the v11 world for use with v11.
 
