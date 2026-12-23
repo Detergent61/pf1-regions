@@ -2,7 +2,7 @@
 
 Six single-action region behaviors for Foundry VTT 14.370 or later within v14, and Pathfinder 1e v12. No module dependencies.
 
-Version **0.2.1** is an initial compatibility release. Automated checks use the released PF1 12.0 source and installed Foundry 14.371 code with document fixtures. Live-world validation remains pending.
+Automated checks use the released PF1 12.0 source and installed Foundry 14.371 code with document fixtures.
 
 | Behavior | Action |
 | --- | --- |
