@@ -23,6 +23,27 @@ Add, remove, or toggle a selected buff on actors affected by a region. Buff matc
 
 ---
 
+> The following usage reference describes the PF1 v12 release. For PF1 v11, see the [earlier documentation](docs/previous-readme.md).
+
+## Configuring Region Behaviors
+
+Draw or select a Region, open **Behaviors**, and add one action for each condition or buff change. Choose an event and the PF1 condition, or drop a buff into the Buff field.
+
+| Behavior | Result |
+| --- | --- |
+| Add Condition | Apply the selected PF1 condition |
+| Remove Condition | Remove the selected condition |
+| Toggle Condition | Switch the selected condition on or off |
+| Add Buff | Add an active copy or activate a matching buff |
+| Remove Buff | Delete the matching buff item |
+| Toggle Buff | Switch a matching buff on or off |
+
+For an effect that begins on entry and ends on exit, add an **Add Condition** behavior for **Token Enters** and a separate **Remove Condition** behavior for **Token Exits**. Equivalent buff behaviors can use the same source buff. **Token Moves In / Moves Out** use movement segments and can respond to a token crossing a region even if it ends outside; **Token Enters / Exits** follow Foundry's membership events, including elevation and region changes.
+
+A connected GM performs the updates. Linked tokens share their actor's state; unlinked tokens use their synthetic actor. Buff matching prefers source identity and falls back to an exact name for an untracked buff. Region behaviors do not count overlapping grants or restore a condition's earlier state: removing one can remove a matching condition gained elsewhere. See the [PF1 v12 guide](pf1-v12/README.md) for triggers and buff matching.
+
+---
+
 ## Installation
 
 - **PF1 v12:** version 0.2.1, source in [`pf1-v12/`](pf1-v12/).
