@@ -5,7 +5,7 @@
   "version": "0.2.1",
   "authors": [
     {
-      "name": "mattp"
+      "name": "Detergent"
     }
   ],
   "compatibility": {
@@ -47,5 +47,8 @@
     }
   },
   "readme": "README.md",
-  "license": "LICENSE"
+  "license": "LICENSE",
+  "url": "https://github.com/Detergent61/pf1-regions",
+  "manifest": "https://raw.githubusercontent.com/Detergent61/pf1-regions/main/pf1-v12/module.json",
+  "download": "https://github.com/Detergent61/pf1-regions/releases/download/v0.2.1/pf1-regions-0.2.1-pf1-v12-foundry.zip"
 }
